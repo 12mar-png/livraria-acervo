@@ -14,6 +14,7 @@ $resumo = $pdo->query("SELECT COUNT(*) AS total_titulos,
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Acervo da Livraria</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Acervo da Livraria</h1>
